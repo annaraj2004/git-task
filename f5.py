@@ -1,1 +1,1 @@
-print("This is f5 of feature")
+print("This is f5 of release")
