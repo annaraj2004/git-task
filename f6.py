@@ -1,1 +1,1 @@
-print("f6 of master")
+print("f6 of master point 7")
